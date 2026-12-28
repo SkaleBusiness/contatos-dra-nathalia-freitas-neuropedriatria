@@ -1,0 +1,6 @@
+{
+  "name": "Dra. Nathália Freitas",
+  "description": "Dra. Nathália Freitas — Neuropediatria e Medicina de Família e Comunidade. Agendamento de consultas e locais de atendimento em Santa Helena (Clínica CEMP) e Rio Verde (Clínica Hormonal).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
